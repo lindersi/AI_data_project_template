@@ -1,0 +1,10 @@
+# Extra ignores if you work only inside 04_dev; root .gitignore also applies.
+.env
+.data/
+**/*.sql.bak
+**/*.log
+**/__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/

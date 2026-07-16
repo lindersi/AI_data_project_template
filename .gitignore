@@ -1,0 +1,84 @@
+# --- Secrets & local env ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+.secrets/
+
+# --- Python ---
+.venv/
+venv/
+env/
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+
+# --- Node (frontend, if used) ---
+node_modules/
+.npm/
+.pnpm-store/
+.next/
+.nuxt/
+.vite/
+*.tsbuildinfo
+
+# --- Docker / Compose local state ---
+.docker/
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+# --- Local data & runtime ---
+# Scoped to 04_dev so code folders named "data/" elsewhere are not ignored.
+04_dev/**/data/*
+!04_dev/**/data/.gitkeep
+.data/
+*.sql.bak
+*.dump
+*.backup
+logs/
+*.log
+tmp/
+temp/
+
+# --- Editors / IDEs (Cursor, VS Code, JetBrains) ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.code-workspace
+*.swp
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.bak
+*.bkp
+.$*
+
+# --- On-prem / deploy local overrides ---
+*.local
+*.local.*
+deploy/local/
+inventory.local.yml
+helm/values.local.yaml
