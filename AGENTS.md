@@ -16,6 +16,7 @@ Work only on this project’s evaluation, documentation, and implementation. Pre
 - Plan and review non-trivial or multi-file work; ask when scope is unclear.
 - Prefer small, focused changes that match existing style.
 - Do not commit secrets. Do not run destructive commands unless the user asks.
+- Ignore `05_playground/` (do not read, edit, search, or cite) unless the user explicitly asks. Project scratch that may promote belongs in `02_docs/07_work-notes.md`.
 
 ## Single source of truth (actively enforce)
 
@@ -36,9 +37,15 @@ When creating or editing anything under `02_docs/`, follow [02_docs/README.md](0
 - Promote or delete work-notes; do not let them become a second source of truth.
 - Help the user keep gates honest: if implementation or evaluation changes a need, update requirements (and decisions) instead of only patching the spec.
 
+## Session start
+
+At the beginning of a new session (or when the user asks where things stand), read [01_planning/STATE.md](01_planning/STATE.md) first, then only the files it points to. Keep that file short: session focus, blockers, open tasks — not a second copy of requirements, decisions, or architecture. Update it at session end when the handoff changed.
+
 ## Where to look
 
+- Session handoff: [01_planning/STATE.md](01_planning/STATE.md).
 - Folder purposes: root [README.md](README.md) and each folder’s `README.md`.
 - Product/design truth and doc workflow: [02_docs/README.md](02_docs/README.md).
 - Implementation: [04_dev/README.md](04_dev/README.md).
+- Personal experiments (ignore by default): [05_playground/README.md](05_playground/README.md).
 - Load only the files needed for the current task.

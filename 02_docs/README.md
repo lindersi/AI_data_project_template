@@ -32,6 +32,6 @@ When you materially edit a doc, update its row here in the same change.
 1. **Gates, not waterfall.** Typical order: requirements → concept → evaluation → decisions → specification. You may revise an earlier doc after later work — update that doc and, if a choice changed, add or amend a `D-###` in [05_decisions.md](05_decisions.md). Do not silently override requirements inside the specification.
 2. **Thin decisions.** Long comparison and scoring stay in [03_evaluation.md](03_evaluation.md). [05_decisions.md](05_decisions.md) records only: problem, choice, why, alternatives in brief, conditions/follow-up.
 3. **Specification is the code handoff.** Versions, schemas, topology, and measurable rules live in [04_specification.md](04_specification.md). Do not grow a second architecture story in `04_dev/README.md` or chat; link back here.
-4. **Ruthless work-notes.** [07_work-notes.md](07_work-notes.md) is ephemeral. At each milestone (or weekly): promote lasting findings, delete the rest.
+4. **Ruthless work-notes.** [07_work-notes.md](07_work-notes.md) is ephemeral. At each milestone (or weekly): promote lasting findings, delete the rest. Personal / irrelevant experiments go in `05_playground/`, not here.
 5. **Skip unused files.** Mark unused lifecycle docs `Skipped` in the status table; do not invent filler content.
 6. **Code follows baseline.** Prefer meaningful implementation only against a `Baseline` (or explicitly agreed draft) specification. If code disagrees with the spec, update the spec (and decisions if needed) in the same effort.
