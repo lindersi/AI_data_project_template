@@ -17,8 +17,8 @@
 **Agent start (copy-paste):**
 
 ```text
-Project: <name>. Read 01_planning/STATE.md and <relevant files>.
-Goal: <one concrete outcome>.
+Project: <name>. Read 01_planning/STATE.md, then 02_docs/README.md status table.
+Goal: <one concrete outcome>. Do not jump ahead of doc gates unless I waive a named gate.
 ```
 
 **Pointers:** `02_docs/…` · `04_dev/…`

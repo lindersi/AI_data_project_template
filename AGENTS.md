@@ -29,9 +29,10 @@ Do not wait for the user to spot duplication — and do **not** scan the whole r
 
 ## Documentation discipline
 
-When creating or editing anything under `02_docs/`, follow [02_docs/README.md](02_docs/README.md) (status table + working discipline). Especially:
+When creating or editing anything under `02_docs/` (or starting implementation in `04_dev/`), read the status table and **Do not jump ahead** rules in [02_docs/README.md](02_docs/README.md). Especially:
 
-- Update the status table in that README when a doc’s maturity changes; do not add per-file status/version headers.
+- Update the status table when a doc’s maturity changes; do not add per-file status/version headers.
+- Do not fill later lifecycle docs or write meaningful `04_dev/` code while prerequisites are unmet — stop and name the missing status (or ask for an explicit waive).
 - Keep decisions thin; keep debate in evaluation.
 - Treat the specification as the only implementation baseline; do not duplicate architecture in `04_dev/`.
 - Promote or delete work-notes; do not let them become a second source of truth.

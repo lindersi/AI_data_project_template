@@ -4,7 +4,7 @@ alwaysApply: true
 ---
 
 Follow AGENTS.md for all shared workflow and safety rules (including single source of truth / anti-redundancy).
-When editing `02_docs/`, also follow the status table and working discipline in `02_docs/README.md`.
+When editing `02_docs/` or `04_dev/`, follow the status table and **Do not jump ahead** gates in `02_docs/README.md`.
 
 Cursor-specific:
 
